@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Owner Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="mobile-dashboard">
+
+    <h2>📊 Owner Dashboard</h2>
+    <p>Manage your equipment and earnings</p>
+
+    <div class="dashboard-grid">
+
+        <div class="dash-card">
+            🚜<br>Total Equipment<br>
+            <span id="totalEquipment">0</span>
+        </div>
+        
+        <div class="dash-card">
+            💰<br>Total Earnings<br>
+            <span id="totalEarnings">₹0</span>
+        </div>
+        
+        <div class="dash-card">
+            ⭐<br>Average Rating<br>
+            <span>4.7</span>
+        </div>
+        
+        <div class="dash-card">
+            📦<br>Active Bookings<br>
+            <span id="activeBookings">0</span>
+        </div>
+        
+        <div class="dash-card"
+        onclick="window.location.href='add-equipment.html'">
+            ➕<br>Add Equipment
+        </div>
+
+        <div class="dash-card">
+            📊<br>View Reports
+        </div>
+
+    </div>
+
+    <br><br>
+
+    <h2>🚜 Added Equipment</h2>
+    <div id="equipmentList"></div>
+
+    <br><br>
+
+    <h2>📦 Booking Requests</h2>
+    <div id="bookingRequests"></div>
+
+</div>
+
+<script src="owner-dashboard.js"></script>
+
+</body>
+</html>

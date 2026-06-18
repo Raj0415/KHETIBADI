@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FarmShare</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+</head>
+<body>
+
+<nav>
+    <h2>🚜 FarmShare</h2>
+
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#equipment">Equipment</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+    </ul>
+</nav>
+
+<section class="premium-hero">
+    <div class="hero-overlay">
+
+        <h1>KHETIBADI</h1>
+        <p>खेती के उपकरण, ड्राइवर और बुकिंग — सब एक जगह</p>
+
+        <div class="hero-buttons">
+            <button onclick="window.location.href='role-selection.html'">
+                Get Started
+            </button>
+
+            <button onclick="window.location.href='#equipment'">
+                Explore Equipment
+            </button>
+        </div>
+
+    </div>
+</section>
+<section class="stats-section">
+
+    <div class="stat-card">
+        <h2>100+</h2>
+        <p>Available Equipment</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>50+</h2>
+        <p>Verified Drivers</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>20+</h2>
+        <p>Villages Covered</p>
+    </div>
+    <section class="fs-map-preview">
+
+        <div class="fs-map-card">
+    
+            <div class="fs-map-info">
+                <h2>🗺️ KHETIBADI<br>Live Field Map</h2>
+                <div class="green-line"></div>
+    
+                <p>Nearby equipment aur drivers ko<br>real map par dekho</p>
+    
+                <div class="map-status-row vertical">
+                    <span>🟢 Available</span>
+                    <span>🧑‍🔧 Drivers</span>
+                    <span>🔴 Booked</span>
+                </div>
+    
+                <button onclick="window.location.href='live-map.html'">
+                    Open Full Live Map 📍
+                </button>
+            </div>
+    
+            <div class="mini-real-map">
+                <div id="homePreviewMap"></div>
+            </div>
+    
+            <div class="map-right-panel">
+                <h2>🗺️ KHETIBADI Live Map</h2>
+    
+                <div class="map-control-box">🚜 Equipment <span>›</span></div>
+                <div class="map-control-box">🧑‍🔧 Drivers <span>›</span></div>
+                <div class="map-control-box">✅ Available Now <span>›</span></div>
+    
+                <button onclick="window.location.href='live-map.html'">
+                    ← Back
+                </button>
+            </div>
+    
+        </div>
+    
+        <div class="map-bottom-note">
+            ✅ Real-time tracking • Live locations • Nearby equipment & drivers
+        </div>
+    
+    </section>
+   
+</section>
+<section class="how-section" id="how">
+
+    <h2>How KHETIBADI Works</h2>
+
+    <div class="how-container">
+
+        <div class="how-card">
+            <h3>1️⃣ Choose Equipment</h3>
+            <p>Select tractor, harvester, rotavator or seeder.</p>
+        </div>
+
+        <div class="how-card">
+            <h3>2️⃣ Book & Confirm</h3>
+            <p>Fill booking details and confirm your request.</p>
+        </div>
+
+        <div class="how-card">
+            <h3>3️⃣ Get Service</h3>
+            <p>Owner or driver reaches your location.</p>
+        </div>
+
+    </div>
+
+</section>
+<section class="trust-section">
+
+    <h2>Why Choose KHETIBADI?</h2>
+
+    <div class="trust-container">
+
+        <div class="trust-card">
+            <h3>✅ Verified Owners</h3>
+            <p>Equipment owners and drivers can be verified before listing.</p>
+        </div>
+
+        <div class="trust-card">
+            <h3>💰 Affordable Rent</h3>
+            <p>Farmers can compare rent and choose the best option.</p>
+        </div>
+
+        <div class="trust-card">
+            <h3>📍 Local Availability</h3>
+            <p>Find nearby equipment and drivers from your village or city.</p>
+        </div>
+
+    </div>
+
+</section>
+<section class="featured-section">
+
+    <h2>🔥 Featured Equipment</h2>
+
+    <div class="featured-container">
+
+        <div class="featured-card">
+            🚜
+            <h3>Tractor</h3>
+            <p>Most Booked This Month</p>
+        </div>
+
+        <div class="featured-card">
+            🌾
+            <h3>Harvester</h3>
+            <p>Best Rated Equipment</p>
+        </div>
+
+        <div class="featured-card">
+            🌱
+            <h3>Seeder</h3>
+            <p>Affordable Choice</p>
+        </div>
+
+    </div>
+
+</section>
+<section class="about" id="about">
+    <h2>About FarmShare</h2>
+    <p>
+        FarmShare is a platform that helps farmers rent and share
+        agricultural equipment at affordable prices.
+    </p>
+</section>
+
+<section class="equipment" id="equipment">
+
+    <h2>Available Equipment</h2>
+
+    <div class="equipment-wrapper">
+
+        <button class="scroll-btn left" onclick="scrollLeftCards()">
+            ❮
+        </button>
+
+        <div id="ownerEquipmentCards"></div>
+
+        <button class="scroll-btn right" onclick="scrollRightCards()">
+            ❯
+        </button>
+
+    </div>
+
+    <h2>Default Equipment</h2>
+
+    <div class="equipment-container">
+
+        <div class="card">
+            <img src="image/tractor.jpg" alt="Tractor">
+            <h3>🚜 Tractor</h3>
+            <p>₹500 / Hour</p>
+            <button onclick="window.location.href='equipment-details.html?item=tractor'">
+                Book Now
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="image/harvester.jpg" alt="Harvester">
+            <h3>🌾 Harvester</h3>
+            <p>₹800 / Hour</p>
+            <button onclick="window.location.href='equipment-details.html?item=harvester'">
+                Book Now
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="image/rotavator.jpg" alt="Rotavator">
+            <h3>🚜 Rotavator</h3>
+            <p>₹300 / Hour</p>
+            <button onclick="window.location.href='equipment-details.html?item=rotavator'">
+                Book Now
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="image/seeder.jpg" alt="Seeder">
+            <h3>🌱 Seeder</h3>
+            <p>₹250 / Hour</p>
+            <button onclick="window.location.href='equipment-details.html?item=seeder'">
+                Book Now
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="home-preview-map.js"></script>
+<script src="home-equipment.js"></script>
+</body>
+</html>

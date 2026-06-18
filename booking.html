@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Equipment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="booking-page">
+
+    <div class="booking-card-box">
+
+        <h1>🚜 Book Equipment</h1>
+        <p class="form-subtitle">Fill the details below to confirm your booking</p>
+
+        <label>👨 Farmer Name</label>
+        <input id="farmerName" type="text" placeholder="Enter Farmer Name">
+
+        <label>📱 Mobile Number</label>
+        <input id="mobile" type="text" placeholder="Enter Mobile Number">
+
+        <label>📍 Village / Location</label>
+        <input id="location" type="text" placeholder="Enter Village / Location">
+
+        <label>🚜 Select Main Equipment</label>
+        <select id="mainEquipment">
+            <option value="">Select Equipment</option>
+        </select>
+
+        <label>🚚 Additional Equipment</label>
+        <select id="additionalEquipment">
+            <option value="None">Select Additional Equipment</option>
+            <option value="Trolley">🚚 Trolley</option>
+            <option value="Cultivator">🌱 Cultivator</option>
+            <option value="Rotavator">🚜 Rotavator</option>
+            <option value="Seeder">🌾 Seeder</option>
+            <option value="Water Tanker">💧 Water Tanker</option>
+        </select>
+
+        <label>📅 Booking Date</label>
+        <input id="bookingDate" type="date">
+
+        <label>⏰ Number of Hours</label>
+        <input id="hours" type="number" placeholder="Enter Number of Hours" oninput="calculateAmount()">
+
+        <p id="totalAmount">₹0</p>
+
+        <label>🧑‍🔧 Driver Required</label>
+        <select id="driverRequired" onchange="toggleDriverSelect()">
+            <option value="">Select Option</option>
+            <option value="Yes">Yes</option>
+            <option value="No">No</option>
+        </select>
+
+        <div id="driverSelectBox" style="display:none;">
+            <label>🧑‍🔧 Select Driver</label>
+            <select id="selectedDriver">
+                <option value="">Select Driver</option>
+            </select>
+        </div>
+
+        <label>📝 Special Instructions</label>
+        <input id="instructions" type="text" placeholder="Any special request">
+
+        <button onclick="saveBooking()">🚜 Confirm Booking</button>
+
+        <p id="message"></p>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

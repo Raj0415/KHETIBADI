@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Driver Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="login-box">
+
+    <h2>🧑‍🔧 Driver Profile</h2>
+
+    <input id="driverName" type="text" placeholder="Driver Name">
+    <input id="driverAge" type="number" placeholder="Age">
+    <input id="driverMobile" type="text" placeholder="Mobile Number">
+    <input id="driverAddress" type="text" placeholder="Village / Address">
+    <input id="driverExperience" type="text" placeholder="Experience (Years)">
+    <input id="driverFare" type="number" placeholder="Fare Per Hour">
+
+    <select id="driverAvailability">
+        <option value="">Availability</option>
+        <option>Available Now</option>
+        <option>Available Tomorrow</option>
+        <option>Not Available</option>
+    </select>
+
+    <label>Upload Profile Photo</label>
+    <input id="driverPhoto" type="file">
+
+    <button onclick="saveDriver()">
+        Save Driver Profile
+    </button>
+
+    <p id="message"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

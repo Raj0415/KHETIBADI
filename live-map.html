@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Live Map - KHETIBADI</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://unpkg.com/leaflet/dist/leaflet.css">
+</head>
+<body>
+
+<script>
+    const previewMode =
+    new URLSearchParams(window.location.search).get("preview");
+
+    if(previewMode === "true"){
+        document.body.classList.add("preview-mode");
+    }
+</script>
+
+<div class="map-layout">
+
+    <div class="map-sidebar">
+        <h2>🗺️ KHETIBADI Live Map</h2>
+
+        <button>🚜 Equipment</button>
+        <button>🧑‍🔧 Drivers</button>
+        <button>✅ Available Now</button>
+        <button onclick="window.location.href='dashboard.html'">
+            ⬅ Back
+        </button>
+    </div>
+
+    <div id="map"></div>
+
+</div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="live-map.js"></script>
+
+</body>
+</html>
